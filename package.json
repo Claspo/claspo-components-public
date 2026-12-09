@@ -12,7 +12,8 @@
     "test": "jest --no-cache --config jest.config.js",
     "bundle": "rm -rf out && npm i && npm run test && npm run build",
     "bundle:local": "rm -rf out && npm i && npm run test && npm run build:local",
-    "package": "npm run bundle && cp package.json LICENSE.md README.md out && cd out && npm publish --access=public && cd .."
+    "package": "npm run bundle && cp package.json LICENSE.md README.md out && cd out && npm publish --access=public && cd ..",
+    "build:custom": "node tools/build-custom-component.js"
   },
   "engines": {
     "node": ">=18.16.0"
@@ -24,6 +25,7 @@
   "devDependencies": {
     "@babel/core": "^7.27.4",
     "@babel/preset-env": "^7.27.2",
+    "@claspo/document-connector": "^16.16.3",
     "babel-jest": "^29.7.0",
     "babel-loader": "^10.0.0",
     "copy-webpack-plugin": "^13.0.0",
