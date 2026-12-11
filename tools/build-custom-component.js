@@ -20,9 +20,9 @@ const ROOT = path.resolve(__dirname, '..');
 const OUTPUT_ROOT = path.join(ROOT, 'out', 'custom');
 const BUNDLE_VARIABLE = '__claspoCustomComponent';
 const CLASS_NAME = /^[A-Z][A-Za-z0-9]*Component$/;
-// what the cabinet stores: the manifest up to 256 KB, the bundle up to 3 MB
+// what the cabinet stores: the manifest up to 256 KB, the bundle up to 2 MB
 const MAX_MANIFEST_BYTES = 262_144;
-const MAX_BUNDLE_BYTES = 3 * 1024 * 1024;
+const MAX_BUNDLE_BYTES = 2 * 1024 * 1024;
 
 function findEntry(componentDir) {
   const className = path.basename(componentDir);
